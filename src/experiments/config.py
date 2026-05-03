@@ -26,6 +26,13 @@ EXPERIMENTS = {
     "softmax_attention_finetune": (
         "vgg19_softmax_attention_finetune", "VGG19 + Softmax Attention (Partial Fine-tune)", False, VGG19SoftmaxAttention, {"unfreeze_from_layer": 35}
     ),
+    "softmax_attention_finetune_v2": (
+    "vgg19_softmax_attention_finetune_v2",
+    "VGG19 + Softmax Attention (Partial Fine-tune, unfreeze=40)",
+    False,
+    VGG19SoftmaxAttention,
+    {"unfreeze_from_layer": 40}
+    ),
     "softmax_attention_finetune_aug": (
         "vgg19_softmax_attention_finetune_aug",
         "VGG19 + Softmax Attention (Partial Fine-tune) + Aug",
